@@ -1,0 +1,7 @@
+containers:
+  - className: ГородL
+    menuPath: CityBuilding
+    caption: Город
+  - className: ЗданиеL
+    menuPath: CityBuilding
+    caption: Здание

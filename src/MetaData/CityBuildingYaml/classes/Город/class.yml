@@ -1,0 +1,12 @@
+name: Город
+description: Город
+caption: Город
+attributes:
+  - name: Наименование
+    type: string
+    order: 1
+    isNullable: true
+  - name: Площадь
+    type: int
+    order: 2
+    isNullable: true

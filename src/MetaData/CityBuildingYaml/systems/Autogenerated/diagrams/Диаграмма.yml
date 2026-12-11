@@ -1,0 +1,20 @@
+diagramType: CAD
+name: Диаграмма
+primitives:
+  - type: CADClass
+    caseName: Город
+    position: 220, 137
+    size: 161, 78
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: Здание
+    position: 590, 151
+    size: 137, 78
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Город
+    endPrimitive: Здание
+    points:
+      - 300, 180
+      - 655, 186
+    font: DejaVu Sans 9pt

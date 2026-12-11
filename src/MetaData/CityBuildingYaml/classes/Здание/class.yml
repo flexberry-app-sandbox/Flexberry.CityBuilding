@@ -1,0 +1,12 @@
+name: Здание
+description: Здание
+caption: Здание
+attributes:
+  - name: Номер
+    type: int
+    order: 1
+    isNullable: true
+  - name: КолвоЭтажей
+    type: int
+    order: 2
+    isNullable: true

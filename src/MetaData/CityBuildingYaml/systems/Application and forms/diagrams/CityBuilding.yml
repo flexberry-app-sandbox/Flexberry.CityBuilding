@@ -1,0 +1,23 @@
+diagramType: CAD
+name: CityBuilding
+primitives:
+  - type: CADClass
+    caseName: ГородE
+    position: 150, 210
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ГородL
+    position: 450, 210
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗданиеE
+    position: 150, 270
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗданиеL
+    position: 450, 270
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: CityBuilding
+    position: 300, 150
+    font: DejaVu Sans 9pt

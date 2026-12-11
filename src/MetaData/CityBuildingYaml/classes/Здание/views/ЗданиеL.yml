@@ -1,0 +1,8 @@
+name: ЗданиеL
+properties:
+  - name: Номер
+    caption: Номер
+  - name: КолвоЭтажей
+    caption: Колво этажей
+  - name: Город.Наименование
+    caption: Наименование

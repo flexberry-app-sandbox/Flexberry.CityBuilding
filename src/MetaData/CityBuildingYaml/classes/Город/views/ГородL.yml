@@ -1,0 +1,6 @@
+name: ГородL
+properties:
+  - name: Наименование
+    caption: Наименование
+  - name: Площадь
+    caption: Площадь

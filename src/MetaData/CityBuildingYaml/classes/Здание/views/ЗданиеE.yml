@@ -1,0 +1,14 @@
+name: ЗданиеE
+properties:
+  - name: Номер
+    caption: Номер
+  - name: КолвоЭтажей
+    caption: Колво этажей
+  - name: Город
+    caption: Город
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: Наименование
+  - name: Город.Наименование
+    caption: Наименование
+    visible: false
