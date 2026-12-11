@@ -16,13 +16,13 @@
     },
     "Frontend": {
       "EmberJs": {
-        "EmberApp": true,
+        "EmberApp": false,
         "EmberAddon": false,
-        "Build": true,
-        "GitClone": true,
-        "GitPush": true,
+        "Build": false,
+        "GitClone": false,
+        "GitPush": false,
         "GhPagesPush": true,
-        "EmberMetadata": true
+        "EmberMetadata": false
       },
       "ApacheCordova": {
         "CordovaProject": false,
@@ -30,15 +30,15 @@
       }
     },
     "Backend": {
-      "AspNet": true,
+      "AspNet": false,
       "AspNetCore": true,
       "Java": true
     },
     "Docker": {
       "Dockerfile": false,
-      "DockerfileAutobuild": true,
-      "DockerBuildShellScript": true,
-      "DockerSwarm": true
+      "DockerfileAutobuild": false,
+      "DockerBuildShellScript": false,
+      "DockerSwarm": false
     },
     "CiCd": {
       "AzureDevOps": false,
